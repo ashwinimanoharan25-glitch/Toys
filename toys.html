@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toys Concept | Premium Collection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f0f0f;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #1c7fa9;
+            color: #fff;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 { 
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.4rem; 
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            opacity: 0.8;
+        }
+
+        nav a:hover { opacity: 1; }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(rgba(15, 15, 15, 0.7), rgba(15, 15, 15, 0.7)), url("be6.jpg") no-repeat center/cover;
+            color: white;
+        }
+
+        .hero h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 15px;
+            font-size: 2.2rem;
+        }
+
+        .hero button {
+            margin-top: 25px;
+            padding: 12px 35px;
+            border: none;
+            background: #e2e4ed;
+            color: #144171;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.4s ease;
+            text-transform: uppercase;
+        }
+
+        .hero button:hover { 
+            background: #1c7fa9; 
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(28, 127, 169, 0.3);
+        }
+
+        /* Form Styling */
+        .booking-container {
+            max-width: 550px;
+            margin: -40px auto 40px; /* Overlap effect */
+            padding: 35px;
+            background: #1a1a1a;
+            border-radius: 12px;
+            border: 1px solid #333;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            position: relative;
+        }
+
+        .booking-header {
+            text-align: center;
+            color: #4a90e2;
+            font-weight: bold;
+            margin-bottom: 25px;
+            display: block;
+            letter-spacing: 1px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            color: #4a90e2;
+            letter-spacing: 1px;
+        }
+
+        input[type="text"], textarea {
+            background-color: #262626;
+            color: #ffffff;
+            border: 1px solid #333;
+            padding: 12px;
+            border-radius: 6px;
+            outline: none;
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #4a90e2;
+            background: #2d2d2d;
+        }
+
+        /* Submit Button */
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            background: #4a90e2;
+            border: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        .submit-btn:hover { background: #357abd; }
+
+        /* Image Styling */
+        .ma {
+            display: block;
+            margin: 60px auto;
+            width: 85%;
+            max-width: 650px;
+            border-radius: 15px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+            transition: transform 0.4s;
+        }
+        
+        .ma:hover { transform: scale(1.02); }
+
+        /* Content Section */
+        .content {
+            padding: 60px 5%;
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .content h2 { 
+            margin-bottom: 20px; 
+            color: #1c7fa9; 
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+        }
+
+        .content p { margin-bottom: 30px; color: #b0b0b0; font-size: 1.1rem; }
+
+        .btn-group button {
+            padding: 12px 25px;
+            margin: 8px;
+            border: 2px solid #1c7fa9;
+            background: #1c7fa9;
+            color: white;
+            cursor: pointer;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-group button:last-child {
+            background: transparent;
+            color: #1c7fa9;
+        }
+
+        .btn-group button:hover {
+            background: #1c7fa9;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Technical Specs Table */
+        .feature-table-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .feature-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #161616;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #333;
+        }
+
+        .feature-table th {
+            background-color: #1c7fa9;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8rem;
+        }
+
+        .feature-table td {
+            padding: 15px;
+            border-bottom: 1px solid #222;
+        }
+
+        .feature-table tr:hover { background: #1d1d1d; }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #0a0a0a;
+            color: #666;
+            margin-top: 60px;
+            border-top: 1px solid #222;
+        }
+
+        @media (max-width: 768px) {
+            header { background-color: #000; padding: 15px; }
+            .hero h2 { font-size: 1.6rem; }
+            .booking-container { margin: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TOYS CONCEPT</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Experience the Joy</h2>
+            <p>Premium collections designed for creativity and growth.</p>
+            <button>Learn More</button>
+        </section>
+
+        <section class="booking-container">
+            <span class="booking-header">ENTER YOUR DETAILS TO BOOK NOW</span>
+            <form>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" name="firstname" placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label>Contact Info</label>
+                    <input type="text" name="contact" placeholder="Email or Phone">
+                </div>
+                <div class="form-group">
+                    <label>Shipping Address</label>
+                    <textarea name="ADDRESS" rows="3" placeholder="Street, City, Zip Code"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">SUBMIT BOOKING</button>
+            </form>
+        </section>
+
+        <img class="ma" src="toys.jpg" alt="Toys Collection">
+
+        <section class="content">
+            <h2>About Toys Concept</h2>
+            <p>Toys are more than just playthings—they are a source of joy, creativity, and learning for children. They help develop important skills like problem-solving, coordination, and imagination. Whether simple or high-tech, toys hold a special place in childhood memories.</p>
+            
+            <div class="btn-group">
+                <button>BUY NOW</button>
+                <button>CONTACT INFO</button>
+            </div>
+        </section>
+
+        <div class="feature-table-container">
+            <h3 style="color: #4a90e2; margin-bottom: 20px; font-family: 'Orbitron', sans-serif; font-size: 1.1rem; text-align: center;">TECHNICAL SPECS</h3>
+            <table class="feature-table">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Standard Tier</th>
+                        <th>Premium Tier</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Educational toys</td>
+                        <td>Alphabet boards</td>
+                        <td>Number puzzles</td>
+                    </tr>
+                    <tr>
+                        <td>Building Sets</td>
+                        <td>Construction sets</td>
+                        <td>Advanced Blocks</td>
+                    </tr>
+                    <tr>
+                        <td>Soft Toys</td>
+                        <td>Teddy bears</td>
+                        <td>Stuffed dolls</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hello TM | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
